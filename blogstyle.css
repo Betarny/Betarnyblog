@@ -1,0 +1,47 @@
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+/* 文章容器使用 Grid 布局（自动响应式） */
+.articles-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* 单个文章卡片样式 */
+.article-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+}
+
+.article-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.article-card p {
+    color: #666;
+    line-height: 1.4;
+}
+
+.article-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.article-card a:hover {
+    text-decoration: underline;
+}
